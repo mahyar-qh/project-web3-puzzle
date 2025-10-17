@@ -1,0 +1,57 @@
+body {
+  font-family: sans-serif;
+  background: #c8c3c3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 3px;
+  margin: 0 auto 20px;
+  background: #ccc;
+}
+
+.tile {
+  width: 100px;
+  height: 100px;
+  background-image: url("./img/images.webp");
+  background-size: 300px 300px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.tile:hover {
+  transform: scale(1.05);
+}
+
+.empty {
+  background: #f4f4f4;
+  cursor: default;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
